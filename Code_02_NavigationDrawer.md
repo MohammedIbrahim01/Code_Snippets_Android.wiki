@@ -16,6 +16,16 @@
 
 ```
 
+## In styles.xml
+
+```xml
+
+    <style name="AppTheme" parent="Theme.AppCompat.Light.NoActionBar">
+    .....
+    </style>
+
+```
+
 ## nav_header_layout.xml
 
 ```xml
