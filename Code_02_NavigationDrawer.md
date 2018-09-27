@@ -8,6 +8,14 @@
 
 ***
 
+## Add dependencies
+
+```Gradle
+
+    implementation 'com.android.support:design:28.0.0'
+
+```
+
 ## nav_header_layout.xml
 
 ```xml
